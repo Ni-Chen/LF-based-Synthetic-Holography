@@ -1,3 +1,3 @@
 source "https://rubygems.org"
 
-gem "jekyll-theme-neysa", "~> 0.1.7"
+gem "github-pages", group: :jekyll_plugins

@@ -3,7 +3,9 @@ description: Research, methods, and resources for light-field-based synthetic ho
 url: https://ni-chen.github.io
 baseurl: /LF-based-Synthetic-Holography
 
-theme: jekyll-theme-neysa
+remote_theme: ni-chen/jekyll-theme-neysa
+plugins:
+  - jekyll-remote-theme
 
 markdown: kramdown
 kramdown:
